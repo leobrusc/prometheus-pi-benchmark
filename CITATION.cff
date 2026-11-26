@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software when using it in research."
+title: PROMETHEUS
+type: software
+authors:
+  - family-names: Bruscagini de Lima
+    given-names: Leonardo
+    affiliation: Universidade Estadual de Campinas (UNICAMP)
+version: 0.1.0
+license: Apache-2.0
+repository-code: https://github.com/leobrusc/prometheus-pi-benchmark

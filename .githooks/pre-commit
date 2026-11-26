@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+if [ -x .venv/Scripts/detect-secrets-hook.exe ]; then
+    scanner=.venv/Scripts/detect-secrets-hook.exe
+else
+    scanner=.venv/bin/detect-secrets-hook
+fi
+if [ ! -x "$scanner" ]; then
+    echo "Install the development dependencies before committing." >&2
+    exit 1
+fi
+if ! git diff --quiet --; then
+    echo "Stage or set aside unstaged changes before running the credential scan." >&2
+    exit 1
+fi
+git diff --cached --name-only --diff-filter=ACMR -z |
+    xargs -0 -r "$scanner"

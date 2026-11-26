@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prometheus-pi"
+version = "0.1.0"
+description = "A reproducible multi-objective benchmark for evaluating the predictive performance, computational efficiency, and generalization of lightweight machine learning models for prompt injection detection in large language models."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+authors = [{name = "Leonardo Bruscagini de Lima"}]
+dependencies = [
+    "numpy", "pandas", "scipy", "scikit-learn", "matplotlib",
+    "seaborn", "pyyaml", "python-dotenv", "psutil", "joblib",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyterlab", "pytest", "pytest-cov", "ruff", "bandit",
+    "pip-audit", "pip-tools", "detect-secrets",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
