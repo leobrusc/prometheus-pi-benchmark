@@ -53,3 +53,18 @@ Prior decisions remain historical. The researcher explicitly authorized the loca
 | D29 | Publication and closure | Retain candidate title and conditional JAAI path; approve protocol only after independent evidence gates | Confirm individual voucher terms and AC-34 explicitly | PENDING |
 
 [Claims boundary](SCIENTIFIC_CLAIMS_BOUNDARY_AGREEMENT.md) · [Pilot results](HARDWARE_QUALIFICATION_REPORT.md) · [Budget](COMPUTATIONAL_BUDGET_ESTIMATION.md)
+
+## Phase 01.4 decisions and limits
+
+| ID | Decision | Current status | Evidence or remaining dependency |
+| --- | --- | --- | --- |
+| D30 | Implement, version and run isolated synthetic reference service | AUTHORIZED AND EXECUTED | Local pipes, synthetic text and two-second sessions; child-only controls |
+| D31 | Acquire a bounded candidate dataset | PENDING | Researcher elected to await source, revision and quantity definition |
+| D32 | Run private AETHON lineage matching | PENDING | Researcher elected to await an authorized manifest; no data access or audit |
+| D33 | Approve scientific claims separation and publication scope | PENDING | Requires explicit agreement, lineage attestations and evidence-lineage inventory |
+| D34 | Freeze reference CPU and memory measurements | PENDING | CPU throttling observed; exact two-core equivalence and peak commit semantics unresolved |
+| D35 | Confirm candidate deadline, miss ceiling, security thresholds and budget | PENDING | 10 ms/5% evaluated only on synthetic service; 1% FPR, 2 pp recall retention and 95% confidence remain proposed |
+| D36 | Choose disposition if independent evidence cannot be supplied | PENDING | Prefer explicitly declared AETHON extension if independent source and claim evidence cannot be secured; confirm with researcher |
+| D37 | Approve final scientific protocol and Phase 02 | PENDING | No final approval or Phase 02 authorization |
+
+[Reference service](REFERENCE_SERVICE_SPECIFICATION.md) · [Claims separation](SCIENTIFIC_CLAIMS_BOUNDARY_AGREEMENT.md)
