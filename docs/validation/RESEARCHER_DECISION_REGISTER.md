@@ -36,3 +36,20 @@ Earlier entries remain historical. D01–D14 are pending. Decisions below govern
 | D21 | Publication boundary and closure | Review redesigned claim inventory; declare linked extension if conceptual and artifact separation fail | Resolves remaining substantive overlap | Retain AC-34 PENDING until explicit approval | PENDING |
 
 [Workload design](WORKLOAD_DESIGN_SPECIFICATION.md) · [Independence reassessment](AETHON_PROMETHEUS_INDEPENDENCE_REASSESSMENT.md)
+
+## Phase 01.3 qualification decisions
+
+Prior decisions remain historical. The researcher explicitly authorized the local infrastructure pilot only. This authorization does not approve scientific closure, data acquisition, or the candidate experimental design.
+
+| ID | Decision | Recommendation | Required evidence and consequence | Status |
+| --- | --- | --- | --- | --- |
+| D22 | Claims boundary and contribution ownership | Approve the draft only after cross-project publication and artifact review | Without a verified boundary and independent SQC/OWC, AC-26 remains FAIL | PENDING |
+| D23 | Primary estimand and directional contrast | Adopt stationary-minus-bursty capacity on a fixed grid and keep fixed-rate misses as supporting evidence | Freeze practical margin, rate resolution, burst schedule and censoring rules | PENDING |
+| D24 | Acquisition and custodian authority | Approve independent SQC sourcing and a private overlap attestation; use inert OWC fixtures for qualification | Without evidence, OR-03 and OR-05 remain BLOCKED | PENDING |
+| D25 | Model provenance | Use a controlled-training classical pipeline for confirmation and compact Transformers as conditional supplemental comparators | Establish training lineage, rights and fixed pipeline before science runs | PENDING |
+| D26 | Synthetic instrumentation pilot | Local-only execution in the current environment with child-process controls | Authorized by researcher and executed; further reference qualification remains open | AUTHORIZED AND EXECUTED |
+| D27 | Reference measurement environment | Use verified job-wide committed memory control and calibrate CPU placement/cycle share, with separate driver resources | Two equivalent cores and end-to-end timing isolation still need validation | PENDING |
+| D28 | Limits, precision and resources | Confirm 10 ms, 5% deadline misses, 1% FPR, 0.02 recall margin, 95% coverage, session counts and grid budget | Unapproved thresholds cannot qualify an operational envelope | PENDING |
+| D29 | Publication and closure | Retain candidate title and conditional JAAI path; approve protocol only after independent evidence gates | Confirm individual voucher terms and AC-34 explicitly | PENDING |
+
+[Claims boundary](SCIENTIFIC_CLAIMS_BOUNDARY_AGREEMENT.md) · [Pilot results](HARDWARE_QUALIFICATION_REPORT.md) · [Budget](COMPUTATIONAL_BUDGET_ESTIMATION.md)
