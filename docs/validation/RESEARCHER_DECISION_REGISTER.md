@@ -79,3 +79,24 @@ Prior decisions remain historical. The researcher explicitly authorized the loca
 | AUTH-04 | Retain JAAI as the conditional publication destination | AUTHORIZED; individual voucher and publication still pending |
 
 Active cgroup tests, Linux interpreter/dependency installation, a tracked workspace export or clone, and IQ-01 commit and push require separate decisions. AC-26 FAIL, AC-34 PENDING, Phase 01.4 INCOMPLETE and Phase 02 NOT AUTHORIZED are preserved. [IQ-01 report](../IQ_01_INFRASTRUCTURE_QUALIFICATION_REPORT.md)
+
+## IQ-02 researcher authorizations
+
+AUTH-01–AUTH-04 remain historical and in force. These IQ-02 permissions are confined to engineering.
+
+| ID | Approved scope | Disposition |
+| --- | --- | --- |
+| AUTH-05 | Commit seven IQ-01 documents and decision register | Executed at 0ef886b4829f7f9469e763c3d9c7d7318c064c56 |
+| AUTH-06 | Push IQ-01 to private develop and verify CI | Executed; exact-commit workflow passed |
+| AUTH-07 | Install native user-local Linux uv if absent | Executed with verified official archive |
+| AUTH-08 | Install exact isolated Linux CPython 3.12.13 | Executed; system Python preserved |
+| AUTH-09 | Create dedicated ext4 workspace | Executed; original Windows workspace remains canonical |
+| AUTH-10 | Transfer tracked code without credentials or data | Executed and verified per-file digests |
+| AUTH-11 | Install existing dependencies in independent Linux venv | Executed with resolved Linux platform pins |
+| AUTH-12 | Bounded delegated CPU controls | Approved for transient user units |
+| AUTH-13 | Bounded delegated memory and accounting controls | Approved for disposable child allocations |
+| AUTH-14 | Synthetic service and end-to-end tests on Linux | Approved for synthetic qualification |
+| AUTH-15 | Portable instrumentation and tests | Probe and verification tests added; Windows service preserved |
+| AUTH-16 | Commit, push and CI for IQ-02 on private develop | Approved, with final exact commit and workflow tracked |
+
+Scientific approval and the 40 scientific criteria are unaffected. AC-26 FAIL, AC-34 PENDING, Phase 01.4 INCOMPLETE and Phase 02 NOT AUTHORIZED remain in force. The candidate title and conditional JAAI destination remain unchanged. [IQ-02 report](../IQ_02_INFRASTRUCTURE_QUALIFICATION_REPORT.md)
