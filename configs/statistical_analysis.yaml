@@ -1,0 +1,14 @@
+version: "0.1"
+status: DRAFT
+confirmatory: [RQ1]
+exploratory: [RQ2, RQ3, RQ4, RQ5, RQ6]
+alpha: 0.05
+confidence: 0.95
+bootstrap_replicates: 10000
+bootstrap_seed: 42
+sampling_unit: group_id
+profile_unit: paired_session_block
+practical_recall_margin: null
+power_target: 0.80
+pareto_minimize: [negative_recall, fpr, warm_e2e_p95_ms_batch_1, peak_rss_mib]
+deployment_bounds: bonferroni_one_sided

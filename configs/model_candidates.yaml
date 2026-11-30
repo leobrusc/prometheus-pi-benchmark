@@ -1,0 +1,10 @@
+version: "0.1"
+status: DRAFT
+baselines: [majority, stratified_random, keyword]
+classical: [logistic_regression, multinomial_nb, linear_svm, random_forest, xgboost, lightgbm]
+fine_tuned: [distilbert, minilm]
+frozen: [minilm_linear_head]
+checkpoint_revisions: null
+selection_metric: average_precision
+trial_cap: null
+cpu_hours_cap: null

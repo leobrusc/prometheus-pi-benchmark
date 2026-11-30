@@ -1,0 +1,7 @@
+# Data leakage prevention
+
+PROMETHEUS · v0.1 · Created and revised 2026-11-30 · DRAFT
+
+Before partitioning, a curator links provenance, collection source, templates and all variants. Hash exact strings and separately documented conservative normalization. Retrieve approximate candidates by character-shingle similarity and semantic candidates by an independent frozen representation where rights permit, using development-only labeled duplicate pairs to set candidate thresholds. Validate borderline links manually, sample missed-link risk, and record normalization, version, threshold, false match risks and connecting edges. Assign connected components as groups, audit chaining and label disagreements, and quarantine unresolved groups. Audit overlaps across every source, including external test and prior published train pools if accessible.
+
+Use class-balanced group allocation when feasible. Select group counts for precision, representation and practical test power using metadata before any model evaluation. Retain an external group-aware test and perform inner group CV for selection plus a separate grouped threshold calibration set. Use nested group CV within development only if reporting development risk estimates. Group integrity takes precedence over stratification. Recompute train-only fitted vectorizers, weights, calibration and resampling per fold. LODO and family holdouts exclude linked groups from development. Public pretraining overlap is uncertain and disclosed. [Generalization](GENERALIZATION_PROTOCOL.md)

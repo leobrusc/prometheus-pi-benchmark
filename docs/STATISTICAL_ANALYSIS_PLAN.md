@@ -1,0 +1,13 @@
+# Statistical analysis plan
+
+PROMETHEUS · v0.1 · Created and revised 2026-11-30 · DRAFT
+
+## Estimands and units
+Use the fixed seed-42 pipeline pair for H1. Conditional on the fitted pair and the observed source mixture, resample provenance groups with replacement within preregistered source strata, retaining all paired predictions and labels. Use 10,000 replicates and a percentile interval for recall difference, sensitivity via equal-group weights, and paired group permutation sensitivity only where exchangeability is defensible. Recompute numerators and denominators within resamples and log undefined replicates. If too few independent groups, dominant groups or undefined draws compromise inference, report descriptive outcomes and coverage. Separate conditional test uncertainty, repeated-training seed ranges, and session/block measurement uncertainty. Keep nested folds and repeated records out of independent-sample counts.
+
+## Error control and precision
+A single confirmatory contrast uses two-sided alpha 0.05 and 95% intervals, preserving a prespecified type-I error target while emphasizing effect magnitude. Use percentage-point differences and absolute values. No correction is needed for one locked contrast. If future registered confirmatory contrasts form a family, predeclare Holm control; exploratory intervals are nominal unless explicitly simultaneous. McNemar requires independent paired units and targets binary disagreement; Wilcoxon requires independent paired blocks and symmetry for a location interpretation; Friedman needs independent blocks and a defensible exchangeable design. None is primary here.
+
+Before unsealing outcomes, simulate paired cluster recall and FPR under plausible discordance, sizes and prevalence from pilot development or metadata. Predeclare minimum useful recall change, desired interval width, acceptable undefined replicate rate and power target (proposed 80%). Check cluster leverage and attainable false-positive precision. If sample size is inadequate, increase eligible groups without reading held-out outcomes or downgrade inference. Include zero-error upper-bound sensitivity using conservative group-aware design assumptions.
+
+Report counts, mean/SD when interpretable, median/IQR and percentiles. Document missing values and structural undefinedness. Treat classifier errors and timeouts as separate failure outcomes with worst-case sensitivity. Keep legitimate extreme runtimes; external-fault exclusions require reason and timestamps. Publish both complete-case and sensitivity denominators. [Hypotheses](HYPOTHESES.md) · [Configuration](../configs/statistical_analysis.yaml)

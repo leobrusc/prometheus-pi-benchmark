@@ -1,0 +1,14 @@
+version: "0.1"
+status: DRAFT
+positive_label: 1
+negative_label: 0
+digest: sha256
+split_unit: group_id
+selection: grouped_inner_cv
+calibration: disjoint_development_groups
+test: sealed_by_curator
+test_fraction: null
+exact_revision_required: true
+approximate_threshold: null
+semantic_threshold: null
+external_roles: [source_holdout, family_holdout, language_shift, temporal_shift, benign_only]

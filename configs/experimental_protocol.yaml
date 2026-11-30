@@ -1,0 +1,15 @@
+version: "0.1"
+status: DRAFT
+split_seed: 42
+primary_fit_seed: 42
+fit_seeds: [42, 101, 217, 389, 521]
+calibration_fpr_ceiling: 0.01
+primary_detection: recall_at_locked_threshold
+primary_compute: warm_e2e_p95_ms_batch_1
+warm_batches: [1, 32]
+threads: 1
+profiling_block_checkpoints: [10, 15, 20]
+min_warm_requests_per_block: 1000
+relative_p95_halfwidth_goal: 0.10
+deployment_budgets: null
+test_access: sealed

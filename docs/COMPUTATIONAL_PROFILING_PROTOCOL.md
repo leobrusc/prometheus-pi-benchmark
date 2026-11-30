@@ -1,0 +1,9 @@
+# Computational profiling protocol
+
+PROMETHEUS · v0.1 · Created and revised 2026-11-30 · DRAFT
+
+Record Windows build, CPU model and cores, RAM, power plan, affinity support, thermal/load indicators, storage, package versions, backend, precision and thread settings. Proposed primary CPU run uses one effective thread, batch 1, fixed input IDs and length strata, common hardware, exclusive harness and monotonic high-resolution timer. Verify library thread pools and log affinity or scheduler limitations. Separately measure batch 32 throughput with defined concurrency. Run instrumentation for RSS separately to avoid timer distortion, recording sampling interval, process tree inclusion, peak and idle baseline. Include tokenizer/vectorizer/encoder and model assets in deployable bytes.
+
+Cold start uses fresh worker processes, with OS cache state recorded and repeated runs distinguished from physical cold boot. Time initialization to first result. Warm runs discard a fixed development-pilot-selected warm-up, then measure inference and end-to-end stages including validation, transformations and thresholding. Exclude harness scheduling from classifier time and document time boundaries. Pair same workloads and counterbalance configuration order over independent session blocks.
+
+Proposed minimum ten blocks, with at least 1,000 timed inputs per warm block. At prespecified checkpoints of 10, 15 and 20 blocks classify P95 stability using relative half-width of the paired block bootstrap interval, targeting 10%. Report actual precision and label unstable rather than claiming convergence. P99 is descriptive and includes exceedance counts. Retain interruptions and only exclude blocks under preregistered external fault criteria. Report elapsed time, CPU utilization and throughput as completed samples over wall time. Energy is deferred pending validated instrumentation.
