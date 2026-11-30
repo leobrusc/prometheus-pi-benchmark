@@ -6,7 +6,7 @@ PROMETHEUS · v0.1 · Created and revised 2026-11-30 · UNDER REVIEW
 
 | ID | Severity | Finding | Disposition |
 | --- | --- | --- | --- |
-| A01 | HIGH | Closest work already combines sparse/Transformer comparisons with OOD regimes and deployment operating points. PMLR and BERM only had abstract-level extraction. | Narrowed the novelty claim. Full-text feature comparison and distinct workload remain necessary. |
+| A01 | HIGH | Closest work already combines sparse/Transformer comparisons with OOD regimes and deployment operating points. Open manuscript methods establish overlap in threshold selection and deduplication. BERM Figure 1 already measures a latency–F1 frontier. | Narrowed the novelty claim. Full-text feature comparison and distinct workload remain necessary. |
 | A02 | HIGH | The AETHON comparison lacks source documents. | Recorded ten evidence dimensions and required artifacts. Independence remains unresolved. |
 | A03 | HIGH | Group counts, duplicate thresholds, source-level rights and rare false-positive precision remain unverified before dataset access. | Added sealed split, grouping and precision gate. Source approval remains required. |
 | A04 | HIGH | Practical margin and deployment thresholds affect claims of feasibility. | Separated exploratory feasibility and prespecified a conditional H1 downgrade. Budgets require researcher approval. |

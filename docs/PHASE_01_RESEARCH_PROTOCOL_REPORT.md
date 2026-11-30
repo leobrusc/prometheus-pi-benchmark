@@ -72,7 +72,7 @@ Fourteen assessed risks include novelty, independence, rights, contamination and
 
 ## 18. Methodological Audit Results
 
-Four high, five medium and one low finding. [Audit](PHASE_01_METHODOLOGICAL_AUDIT.md)
+Four high, five medium and one low finding. [Audit](PHASE_01_METHODOLOGICAL_AUDIT.md) Structural validation covered 39 Markdown documents and local links, four YAML configs, three CSV tables, 11 BibTeX records and six traceability rows. Mermaid code fences were checked structurally.
 
 ## 19. Regression Test Results
 
@@ -84,7 +84,7 @@ Bandit exited 0 for src. pip-audit exited 0 and returned no known vulnerabilitie
 
 ## 21. GitHub Actions Results
 
-GitHub Actions passed on the Phase 00 develop baseline. Exact Phase 01 submission run to be checked after push. [Baseline CI](https://github.com/leobrusc/prometheus-pi-benchmark/actions/runs/45885219096)
+The Phase 01 documentation and audit submissions passed the develop push workflow. CI includes the tracked-file credential scan, Ruff, pytest, Bandit, pip check and pip-audit. The follow-up evidence commit is covered by the same develop workflow. [Protocol run](https://github.com/leobrusc/prometheus-pi-benchmark/actions/runs/46439111398) · [Audit submission run](https://github.com/leobrusc/prometheus-pi-benchmark/actions/runs/46439753282)
 
 ## 22. Created and Modified Artifacts
 
@@ -92,7 +92,7 @@ GitHub Actions passed on the Phase 00 develop baseline. Exact Phase 01 submissio
 
 ## 23. Git Commit History
 
-`81e6f12` literature and gap. `48b0181` scientific and experimental protocols. Report and audit commit resolved by the path history.
+`81e6f12` literature and gap, `48b0181` scientific and experimental protocols, and `bd3bdda` audit and submission. Verified matching local and remote develop at `bd3bdda7529a2fbcc5668ac04674a33918ee2ab2`. Remote main remained at `848647c`. The follow-up evidence commit is identifiable in the report's Git path history.
 
 ## 24. Outstanding Issues
 
@@ -136,8 +136,8 @@ Provide AETHON records and voucher issuer terms. Approve contribution framing, d
 | AC-28 | Methodological audit completed | PASS | Recorded in the linked phase artifacts |
 | AC-29 | Regression checks passed | PASS | Recorded in the linked phase artifacts |
 | AC-30 | Security audits executed | PASS | Recorded in the linked phase artifacts |
-| AC-31 | GitHub Actions passed | PENDING | Verify the exact submitted commit in GitHub Actions |
-| AC-32 | Development branch synchronized | PENDING | Confirm final report commit against remote develop |
+| AC-31 | GitHub Actions passed | PASS | Phase 01 audit submission workflow succeeded; see linked run |
+| AC-32 | Development branch synchronized | PASS | Local and remote develop matched at audited submission |
 | AC-33 | Phase report generated | PASS | Recorded in the linked phase artifacts |
 | AC-34 | Researcher approval obtained | PENDING | Explicit researcher decision required |
 

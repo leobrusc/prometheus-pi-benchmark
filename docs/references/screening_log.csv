@@ -14,4 +14,4 @@
 "S02","vendor_roundup","https://stormdoor.dev/guides/best-prompt-injection-detection-tools","Title","Exclude","Secondary comparison"
 "S04","jacob_preprint","https://arxiv.org/abs/2501.15145","Metadata","Merge","Same work as jacob2025; use open preprint for methods"
 "S04","PMLR_preprint","https://arxiv.org/abs/2605.26999","Metadata","Merge","Same work as akinrele2026"
-"S02","crossdomain2026","https://arxiv.org/abs/2604.18248","Abstract","Defer","Relevant close prior; extract full methods before novelty freeze"
+"S02","crossdomain2026","https://arxiv.org/abs/2604.18248","Abstract","Defer","Document inspected for dataset overlap; detailed extraction of detector ablations remains outstanding"
