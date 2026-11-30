@@ -1,0 +1,15 @@
+# Computational feasibility assessment
+
+PROMETHEUS · v0.1 · Created and revised 2026-11-30 · UNDER REVIEW
+
+## Observed host and technical constraints
+
+The workspace reports Windows 11 Pro build 26300, Intel Core Ultra 7 265U, 12 physical cores, 14 logical processors, and 31.46 GiB RAM. This supports local tooling but heterogeneous core classes and timing isolation are unverified. No quota enforcement tests or inference benchmark were executed. A dedicated host or controlled VM is preferred if comparable core allocations and generator separation cannot be established. A VM is a separate profile and requires approval.
+
+Windows Job Object CPU hard caps govern cycle share over scheduling intervals. Affinity or CPU sets govern placement. Neither alone establishes equivalent physical-core capacity across heterogeneous cores. Record core class, SMT, frequency/power policy, CPU throttling, background load and thread libraries; select fixed placement and explicitly define quota units. Windows job memory limits cap committed virtual memory. Peak working set measures resident memory and is a distinct outcome. Report per-worker and job-wide commit peak, RSS accounting for shared pages where applicable, and idle baseline. If verified cap enforcement is unavailable, report measurement-only budgets and exclude those runs from hard-cap claims. [CPU hard cap](https://learn.microsoft.com/en-us/windows/desktop/api/winnt/ns-winnt-jobobject_cpu_rate_control_information) · [Memory limits](https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_extended_limit_information)
+
+## Scope and time budget
+
+The candidate full grid is 4 × 4 × 6 × 5 × 3 = 1,440 settings per detector before replication. Avoid crossing diagnostic concurrency with every open-arrival condition. A proposed ceiling is 30 distinct exploratory cells per detector, with three independent screening sessions each over at most two detectors. At 30 seconds warm-up and 120 seconds observation this is 7.5 hours before restarts and drain. The 12-pair primary comparison adds one nominal hour on one reference pipeline. A separate capacity verification budget must be set from pilot uncertainty. If approval or adequate run count is unavailable, reduce the inferential claim and label unresolved rates indeterminate.
+
+Use CPU-only fixed batch-one pipelines, one worker per allocated logical context as an initial candidate, one native inference thread per worker, and explicit checks for hidden thread pools. Prefer measured thread and worker counts over nominal settings. Qualification checks include generator-only replay, stable timestamp accounting, monotonic timer precision, synthetic failure fixture accounting, controlled cap and allocation tests, and back-to-back repeatability of an inert harness. Batch size 1 supports latency interpretation while admitting request-level concurrency. Neither absolute arrival levels nor SLO values currently represent a verified production distribution. [Design](WORKLOAD_DESIGN_SPECIFICATION.md)
