@@ -108,3 +108,7 @@ See [BibTeX](references/references.bib) and [literature matrix](references/liter
 
 ## 27. Phase 01.1 revision
 The earlier CPU benchmark proposal is refined to a replication and extension centered on decision uncertainty under explicit constraints. The existing working title remains provisional. One confirmatory comparison and five exploratory questions remain. A 1% FPR ceiling and 0.02 recall margin are proposed pending approval; rare-event adequacy and joint bounds govern operational claims. Scientific closure remains incomplete because the local AETHON review found substantive detector-claim overlap. Redesign and explicit approval are pending. [Phase 01.1 report](PHASE_01_1_SCIENTIFIC_VALIDATION_REPORT.md)
+
+## 28. Phase 01.2 operational redesign candidate
+
+The proposed primary object is reliability of fixed standalone CPU detectors under open-arrival load. OQ1 concerns a paired session-level burstiness contrast, and OQ2–OQ3 describe resource-constrained capacity and degradation. Earlier detector-centered hypotheses and configurations are retained as historical proposals and do not authorize operation under the redesigned protocol. The detector security gate remains essential. The redesign is under review, with AC-26 FAIL pending independent evidence and AC-34 PENDING. [Phase 01.2 report](PHASE_01_2_SCIENTIFIC_REDESIGN_REPORT.md) · [Workload design](validation/WORKLOAD_DESIGN_SPECIFICATION.md)

@@ -20,3 +20,19 @@ All recommendations are PROPOSED. Each approval is PENDING.
 | D12 | Rights, lineage and negatives | Dataset eligibility | Eligible approved revisions; reject ambiguous sources | Source-specific rights and lineage checks | [Record](../DATASET_SPECIFICATION.md) | Protects validity | Counts and licenses pending | Narrow domains | Curator evidence | PENDING |
 | D13 | Venue and voucher verification | Publication | JAAI; TMLR; JMLR | Keep JAAI provisional | [Record](JOURNAL_AND_VOUCHER_VERIFICATION.md) | Fits target schedule | Fees and indexing uncertain | Select alternative venue | Redacted voucher and institutional needs | PENDING |
 | D14 | AC-26 and AC-34 | Closure | Keep incomplete; approve once gates met | Keep incomplete pending redesign | [Record](../PHASE_01_1_SCIENTIFIC_VALIDATION_REPORT.md) | Preserves scientific gate | Requires researcher input | Remain incomplete until overlap is resolved | D01–D13 and explicit approval | PENDING |
+
+## Phase 01.2 decisions
+
+Earlier entries remain historical. D01–D14 are pending. Decisions below govern the operational candidate when approved.
+
+| ID | Decision | Options and recommendation | Evidence and trade-off | Dependency or consequence | Approval |
+| --- | --- | --- | --- | --- | --- |
+| D15 | Primary claim and title | Adopt the operational title and OQ1–OQ3, or retain the earlier detector-centered study as an explicitly linked extension | New estimand concerns service capacity; limits generality to the workload | D03 and claim-level review; rejection requires scope replacement | PENDING |
+| D16 | Workload | Independently sourced traces or inert fixtures; recommend inert qualification followed by an independently justified reference workload | Repeatable fixture control with narrower external validity | Freeze arrival distributions and request mix | PENDING |
+| D17 | Reference host | Controlled Windows profile or dedicated alternative; prefer the host that verifies actual enforcement and isolation | Current workstation CPU topology requires validation | Inadequate host caps limit claims to measured budgets | PENDING |
+| D18 | Operating limits | Approve or revise D=50 ms, ε=1%, recall floor, minimum goodput and operational effect size | Magnitudes define decisions; candidate budgets are unvalidated | Without limits, capacity remains descriptive | PENDING |
+| D19 | Security and lineage | Approve independent curator audit, separate held-out cohort and proposed FPR/recall rules | Resolves documentary independence and classification uncertainty | If unavailable, indeterminate security gate and AC-26 remains FAIL | PENDING |
+| D20 | Execution and inference budget | Approve screening cap and fresh session precision budget | Session count limits uncertainty more directly than request count | If budget insufficient, narrow grid and claims | PENDING |
+| D21 | Publication boundary and closure | Review redesigned claim inventory; declare linked extension if conceptual and artifact separation fail | Resolves remaining substantive overlap | Retain AC-34 PENDING until explicit approval | PENDING |
+
+[Workload design](WORKLOAD_DESIGN_SPECIFICATION.md) · [Independence reassessment](AETHON_PROMETHEUS_INDEPENDENCE_REASSESSMENT.md)
