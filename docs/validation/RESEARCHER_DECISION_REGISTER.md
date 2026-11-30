@@ -68,3 +68,14 @@ Prior decisions remain historical. The researcher explicitly authorized the loca
 | D37 | Approve final scientific protocol and Phase 02 | PENDING | No final approval or Phase 02 authorization |
 
 [Reference service](REFERENCE_SERVICE_SPECIFICATION.md) · [Claims separation](SCIENTIFIC_CLAIMS_BOUNDARY_AGREEMENT.md)
+
+## IQ-01 researcher authorizations
+
+| ID | Authorized scope | Status and boundary |
+| --- | --- | --- |
+| AUTH-01 | Preserve the current scientific title | AUTHORIZED; title retained verbatim |
+| AUTH-02 | Diagnose WSL2, Linux and cgroups v2 | AUTHORIZED AND EXECUTED; read-only evidence |
+| AUTH-03 | Install or configure WSL2 if needed, subject to prior confirmation of each administrative operation | CONDITIONAL; existing WSL2 works, no administrative action proposed or executed |
+| AUTH-04 | Retain JAAI as the conditional publication destination | AUTHORIZED; individual voucher and publication still pending |
+
+Active cgroup tests, Linux interpreter/dependency installation, a tracked workspace export or clone, and IQ-01 commit and push require separate decisions. AC-26 FAIL, AC-34 PENDING, Phase 01.4 INCOMPLETE and Phase 02 NOT AUTHORIZED are preserved. [IQ-01 report](../IQ_01_INFRASTRUCTURE_QUALIFICATION_REPORT.md)
