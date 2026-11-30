@@ -20,3 +20,6 @@ Probability and impact are estimated as L/M/H. Level is H when both are at least
 | R12 | Publication bias | Integrity | M | M | M | Report failures and null findings | L | Open | Approve full reporting |
 | R13 | Dependency vulnerabilities | Technical | M | H | H | Lock, scan and review changes | M | Open | Assess future stack |
 | R14 | Schedule delay | Operational | M | M | M | Milestones and verified voucher conditions | M | Open | Confirm venue and timeline |
+
+## Phase 01.1 reassessment
+R01 is reduced to MEDIUM residual risk conditional on the bounded replication-and-extension framing. R02 remains BLOCKED on the confidential thesis. R03–R06 and R09 require source eligibility, grouping and coverage evidence even after the precision analysis. R10 requires a reference CPU and workload. R14 remains open until individual voucher terms and indexing requirements are confirmed. [Remediation matrix](validation/METHODOLOGICAL_REMEDIATION_MATRIX.md)

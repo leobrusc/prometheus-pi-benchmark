@@ -14,3 +14,6 @@ USENIX Security and InjecAgent evaluate application-level security outcomes. The
 
 ## Evidence synthesis
 Use [the extraction matrix](references/literature_matrix.csv) for source types and evidence depth and [the gap analysis](RESEARCH_GAP_ANALYSIS.md) for inference. Reporting and artifact release follow the transparency principles in the NeurIPS reproducibility program report. [Pineau et al.](https://jmlr.org/papers/v22/20-303.html)
+
+## Phase 01.1 evidence update
+Archival PIGuard establishes hard-negative over-defense as prior work. Its authorship and venue are recorded independently of the earlier InjecGuard preprint entry. See the [extended search](references/extended_search_log.csv) and [closest-work assessment](validation/CLOSEST_RELATED_WORKS_COMPARISON.md). [ACL PIGuard](https://aclanthology.org/2025.acl-long.1468/)

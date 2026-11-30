@@ -14,3 +14,6 @@ The unit for detector inference is a provenance group. Every system receives pai
 | RQ6 | Which configurations meet CPU and detection budgets (G3, PromptShield)? | Scenario, pipeline and workload; security and resource bounds | Same profile and lock; target workload realism | Simultaneous feasibility bounds; feasible, infeasible or indeterminate |
 
 See [hypotheses](HYPOTHESES.md) and [traceability](RESEARCH_TRACEABILITY_MATRIX.md).
+
+## Phase 01.1 reassessment
+All six questions remain justified. RQ1 retains a single preregistered contrast conditional on positive design adequacy. RQ2 separates standalone CPU cost and throughput. RQ3 estimates conditional front stability. RQ4 remains offline and static. RQ5 retains source/family/language comparisons. RQ6 requires supported constraint bounds and permits indeterminate outcomes. [Operational proposal](validation/OPERATIONAL_CONSTRAINTS_ANALYSIS.md)

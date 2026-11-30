@@ -1,0 +1,23 @@
+version: "0.1"
+status: PROPOSED
+approved: false
+execution:
+  device: cpu
+  primary_batch_size: 1
+  throughput_batch_size: 32
+security:
+  fpr_candidates: [0.001, 0.005, 0.01]
+  primary_fpr_candidate: 0.01
+  practical_recall_margin: 0.02
+  recall_floor: null
+resources:
+  warm_e2e_p95_ms: [5, 10, 50]
+  peak_rss_mib: [128, 256, 512]
+  serialized_asset_mib: [10, 50, 100]
+  minimum_throughput_per_second: null
+statistics:
+  alpha: 0.05
+  confidence: 0.95
+  bootstrap_draws: 10000
+  hypothesis_family_correction: holm
+  simultaneous_bounds: bonferroni_one_sided

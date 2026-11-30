@@ -105,3 +105,6 @@ Approve the novelty framing, AETHON comparison, sources, exact workloads, margin
 ## 26. References
 
 See [BibTeX](references/references.bib) and [literature matrix](references/literature_matrix.csv).
+
+## 27. Phase 01.1 revision
+The earlier CPU benchmark proposal is refined to a replication and extension centered on decision uncertainty under explicit constraints. The existing working title remains provisional. One confirmatory comparison and five exploratory questions remain. A 1% FPR ceiling and 0.02 recall margin are proposed pending approval; rare-event adequacy and joint bounds govern operational claims. Scientific closure remains incomplete pending local AETHON evidence and explicit approval. [Phase 01.1 report](PHASE_01_1_SCIENTIFIC_VALIDATION_REPORT.md)

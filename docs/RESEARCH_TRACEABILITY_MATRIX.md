@@ -12,3 +12,6 @@ PROMETHEUS · v0.1 · Created and revised 2026-11-30 · DRAFT
 | G3 | RQ6 | Exploratory | Scenario constraints on matched workloads | Eligible deployable pipelines | Recall, FPR, latency, RSS, optional throughput | Simultaneous one-sided limits | Conditional feasibility and indeterminacy |
 
 [Gap analysis](RESEARCH_GAP_ANALYSIS.md) · [Design](EXPERIMENTAL_PROTOCOL.md) · [Statistics](STATISTICAL_ANALYSIS_PLAN.md)
+
+## Phase 01.1 refinements
+RQ1 keeps the paired recall contrast with independent benign FPR verification and a proposed 0.02 operational interpretation margin. RQ2 records full CPU pipeline and separate throughput. RQ3 reports joint resampling stability; RQ4 and RQ5 keep static pairs and lineage-aware holds. RQ6 uses simultaneous directional bounds and reports INDETERMINATE when the evidence is insufficient. [Rare-event analysis](validation/RARE_EVENT_STATISTICAL_ANALYSIS.md) · [Pareto protocol](validation/UNCERTAINTY_AWARE_PARETO_PROTOCOL.md)
