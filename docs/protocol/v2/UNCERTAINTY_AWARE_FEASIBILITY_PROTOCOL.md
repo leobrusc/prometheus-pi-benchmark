@@ -1,0 +1,8 @@
+# Uncertainty-aware feasibility
+
+Apply the full registered constraint vector at every cell: reference FPR, operational false alerts, recall retention, deadline violation, rejection, timeout, benign denial, queue and drain behavior and resource enforcement. FEASIBLE requires all simultaneous confidence limits on the acceptable side and all hard checks satisfied. INFEASIBLE requires an entire simultaneous interval on the violating side or a prespecified attributable hard failure under enforced resources. INDETERMINATE covers unresolved data or bounds. Keep evidence for every rate, including disconnected feasible islands.
+
+For each detector and process, L is the maximum certified feasible rate or 0, and U the maximum rate not certified infeasible or 0. U=0 identifies the sentinel. A certified feasible grid maximum establishes grid capacity only. Any higher capacity remains untested. Avoid interpolation and monotonic search. Freeze a complete grid using independent pilot evidence. Project the joint region to contrast bounds [Lstationary − Ubursty, Ustationary − Lbursty] and average endpoints across the panel. Pareto analysis remains secondary and uses component-wise outcomes plus uncertainty flags. [Inference](STATISTICAL_ANALYSIS_PLAN_V2.md)
+
+
+Require a separately approved absolute reference-recall floor in addition to retention. A pipeline with poor reference recall could otherwise preserve its recall without offering useful protection. Consider minimum deadline-compliant goodput when declaring deployment usefulness. Treat both limits as pending and include their bounds in the registered family when used.

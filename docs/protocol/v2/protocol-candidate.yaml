@@ -1,0 +1,38 @@
+schema_version: "2.0"
+approval_status: PENDING_APPROVAL
+phase_02: NOT_AUTHORIZED
+research_questions:
+  confirmatory: RQ1
+  exploratory: [RQ2, RQ3, RQ4, RQ5]
+hypothesis:
+  id: H-RQ1
+  direction: stationary_minus_bursty_positive
+  estimand: equal_weight_finite_grid_capacity_contrast
+design:
+  status: PROPOSED
+  factors: [detector, arrival_process, offered_rate]
+  detector_panel: [tfidf_logistic_regression, tfidf_linear_svm]
+  resource_accounting: serving_cgroup_with_separate_driver
+  cpu_seconds_per_second: 2
+  memory_mib: 512
+  batch_size: 1
+  fpr_ceiling: 0.01
+  recall_retention_margin: 0.02
+  deadline_ms: 10
+  deadline_violation_ceiling: 0.05
+  arrivals:
+    baseline: homogeneous_poisson
+    burst: equilibrium_two_state_markov_modulated_poisson
+    low_to_high_per_second: 1
+    high_to_low_per_second: 4
+    low_mean_multiplier: 0.5
+    high_mean_multiplier: 3
+  pending: [rate_grid, block_count, practical_effect, terminal_limits, queue_tolerances]
+inference:
+  status: PROPOSED
+  family_alpha: 0.05
+  procedure: simultaneous_bounds_and_grid_projection
+acceptance:
+  AC-26: HISTORICAL_FAIL
+  AC-26-R2: PENDING_APPROVAL
+  AC-34: PENDING
