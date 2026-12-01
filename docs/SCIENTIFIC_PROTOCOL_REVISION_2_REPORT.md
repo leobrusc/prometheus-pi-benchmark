@@ -74,7 +74,9 @@ New files in [the versioned package](protocol/v2/RESEARCH_PROTOCOL_V2.md) plus t
 
 Local verification with the existing virtual environment: pytest 21 passed, Ruff passed, Bandit reported no issues in the scanned scope with four disabled issue instances, pip check found no broken requirements and pip-audit reported no known vulnerabilities among resolved audited packages. The unpublished local `prometheus-pi` distribution was skipped because it is absent from PyPI. These findings are scoped to the tools and audited inputs.
 
-The publishing commit is identified by this report's [private develop path history](https://github.com/leobrusc/prometheus-pi-benchmark/commits/develop/docs/SCIENTIFIC_PROTOCOL_REVISION_2_REPORT.md). [Develop workflow](https://github.com/leobrusc/prometheus-pi-benchmark/actions/workflows/ci.yml?query=branch%3Adevelop)
+The protocol package was published on private develop at commit `2077bc1919b0b2aaf9b50e1699712cce9a6fbdbc`. GitHub Actions CI completed successfully for that exact SHA. The remote main reference was independently checked after publication and remained `848647c72e0b11b620a947775bbda8123182fb4e`. [Exact-commit CI](https://github.com/leobrusc/prometheus-pi-benchmark/actions/runs/46552567342)
+
+The reporting-only follow-up commit and its exact-SHA run can be located through this report''s [private develop path history](https://github.com/leobrusc/prometheus-pi-benchmark/commits/develop/docs/SCIENTIFIC_PROTOCOL_REVISION_2_REPORT.md) and [develop workflow](https://github.com/leobrusc/prometheus-pi-benchmark/actions/workflows/ci.yml?query=branch%3Adevelop).
 
 ## Verdict and remaining gates
 
